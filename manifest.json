@@ -1,0 +1,27 @@
+{
+  "name": "جنرل سائنس دہم - 438 معروضی سوالات",
+  "short_name": "جنرل سائنس 10",
+  "description": "جماعت دہم جنرل سائنس کے 438 منفرد معروضی سوالات اور پریکٹس کوئز ایپ — تیار کردہ: واجد زبیر",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f6f8",
+  "theme_color": "#1b4332",
+  "dir": "rtl",
+  "lang": "ur",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
